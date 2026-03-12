@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Women's Dasher Insoles - Natural Charcoal",
+  "description": "Our removable castor bean sockliner emits less carbon than petroleum-based foam and is contoured to provide flexible, anatomical support.",
+  "url": "https://www.allbirds.com/products/womens-dasher-insoles",
+  "sku": "womens-dasher-insoles",
+  "image": "https://cdn.shopify.com/s/files/1/1104/4168/products/Allbirds_FY20_PDP_Dasher_Insole_TOP.png?v=1601412876",
+  "offers": {
+    "@type": "Offer",
+    "price": "7.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  }
+}

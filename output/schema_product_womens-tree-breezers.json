@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Women's Tree Breezer - Navy Night (Dark Navy Sole)",
+  "description": "Crafted with silky-smooth, breathable eucalyptus tree fiber and a secure fitted collar, the Tree Breezer is a versatile, lightweight, and comfortable ballet flat with no break-in necessary.",
+  "url": "https://www.allbirds.com/products/womens-tree-breezers",
+  "sku": "womens-tree-breezers",
+  "image": "https://cdn.shopify.com/s/files/1/1104/4168/files/TB1WNNT_SHOE_LEFT_GLOBAL_WOMENS_TREE_BREEZERS_NAVY_NIGHT_DARK_NAVY.png?v=1772737563",
+  "offers": {
+    "@type": "Offer",
+    "price": "84.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  }
+}

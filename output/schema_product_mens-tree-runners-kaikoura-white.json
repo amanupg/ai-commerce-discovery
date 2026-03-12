@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Men's Tree Runner - Kaikoura White (White Sole)",
+  "description": "The Allbirds Tree Runner is a breathable and lightweight sneaker made with responsibly sourced eucalyptus tree fiber that feels silky smooth and cool on your skin. These shoes are perfect for everyday casual wear, walking, and warmer weather.",
+  "url": "https://www.allbirds.com/products/mens-tree-runners-kaikoura-white",
+  "sku": "mens-tree-runners-kaikoura-white",
+  "image": "https://cdn.shopify.com/s/files/1/1104/4168/files/TR3MKWW_SHOE_LEFT_GLOBAL_MENS_TREE_RUNNER_KAIKOURA_WHITE_WHITE_f54746ea-c9a5-45dc-907c-90ddc0ae6ecf.png?v=1751166473",
+  "offers": {
+    "@type": "Offer",
+    "price": "80.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  }
+}

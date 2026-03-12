@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Women's Tree Breezer - Mist (Dark Grey Sole)",
+  "description": "Crafted with silky-smooth, breathable eucalyptus tree fiber and a secure fitted collar, the Tree Breezer is a versatile, lightweight, and comfortable ballet flat with no break-in necessary.",
+  "url": "https://www.allbirds.com/products/womens-tree-breezers-mist",
+  "sku": "womens-tree-breezers-mist",
+  "image": "https://cdn.shopify.com/s/files/1/1104/4168/files/TB1WMST_SHOE_LEFT_GLOBAL_WOMENS_TREE_BREEZERS_MIST_DARK_GREY.png?v=1751060586",
+  "offers": {
+    "@type": "Offer",
+    "price": "63.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Physical Gift Cards - Physical Gift Card",
+  "description": "Give the gift of Allbirds with a little something extra. Included with your gift card purchase is our limited edition Bird Guide featuring a few of our favorite airborne friends.",
+  "url": "https://www.allbirds.com/products/physical-gift-cards",
+  "sku": "physical-gift-cards",
+  "image": "https://cdn.shopify.com/s/files/1/1104/4168/products/BirdFacts_Cards_PDP_1_1248c6f8-e9e2-449b-b245-a31d2b694b8d.png?v=1628194044",
+  "offers": {
+    "@type": "Offer",
+    "price": "25.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  }
+}

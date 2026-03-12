@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Men's Wool Runner - True Black (Cream Sole)",
+  "description": "The Allbirds Wool Runner is the orginal wool sneaker that started it all. Called the world's most comfortable shoe, it's flexible, supportive, astonishingly soft, and machine washable. The Wool Runner is breathable, lightweight, and can be worn sockless. Best used for walking, cooler weather, and everyday casual wear.",
+  "url": "https://www.allbirds.com/products/mens-wool-runners-true-black",
+  "sku": "mens-wool-runners-true-black",
+  "image": "https://cdn.shopify.com/s/files/1/1104/4168/files/WR3MTBK_SHOE_LEFT_GLOBAL_MENS_WOOL_RUNNER_TRUE_BLACK_CREAM_e5a8bc76-ac77-4fd6-a372-52c8f970aa52.png?v=1751144635",
+  "offers": {
+    "@type": "Offer",
+    "price": "110.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  }
+}

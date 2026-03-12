@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Women's Breezer Insoles - Natural Grey",
+  "description": "Get the spring back in your step with our high cushion, merino-lined replacement insoles. Made with plant oil-based foam from sustainably grown castor beans.",
+  "url": "https://www.allbirds.com/products/womens-breezer-insoles",
+  "sku": "womens-breezer-insoles",
+  "image": "https://cdn.shopify.com/s/files/1/1104/4168/products/BI1WNCW_INSOLE_TOP_GLOBAL_BREEZER_INSOLE_NATURAL_GREY.png?v=1751418634",
+  "offers": {
+    "@type": "Offer",
+    "price": "7.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  }
+}

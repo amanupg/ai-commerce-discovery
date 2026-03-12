@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+rich
+click
+httpx
+python-dotenv
+jinja2

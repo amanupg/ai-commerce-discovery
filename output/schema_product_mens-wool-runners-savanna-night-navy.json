@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Men's Wool Runners - Savanna Night (Navy Sole)",
+  "description": "The Allbirds Wool Runner is the orginal wool sneaker that started it all. Called the world's most comfortable shoe, it's flexible, supportive, astonishingly soft, and machine washable. The Wool Runner is breathable, lightweight, and can be worn sockless. Best used for walking, cooler weather, and everyday casual wear.",
+  "url": "https://www.allbirds.com/products/mens-wool-runners-savanna-night-navy",
+  "sku": "mens-wool-runners-savanna-night-navy",
+  "image": "https://cdn.shopify.com/s/files/1/1104/4168/files/Allbirds_FY19_August_PDP_WL_RN_Savanna_Night_LAT_f65bf3f0-b6cd-4950-a684-fe3c1317de5f.png?v=1761106668",
+  "offers": {
+    "@type": "Offer",
+    "price": "110.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  }
+}
